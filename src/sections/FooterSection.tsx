@@ -103,15 +103,7 @@ export const FooterSection: React.FC = () => {
                   abdulrahmanlawal175@gmail.com
                 </a>
 
-                <a
-                  href="tel:08082091715"
-                  className="flex items-center gap-3.5 text-sm sm:text-base text-[#D7E2EA]/85 hover:text-white transition-colors"
-                >
-                  <span className="p-3 rounded-full bg-[#D7E2EA]/10 text-[#D7E2EA]">
-                    <Phone className="w-4 h-4" />
-                  </span>
-                  08082091715
-                </a>
+
               </div>
             </div>
 
