@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import emailjs from '@emailjs/browser';
 import FadeIn from '../components/FadeIn';
-import { ArrowUpRight, Mail, Phone, Download, Send, CheckCircle2, AlertCircle } from 'lucide-react';
+import { ArrowUpRight, Mail, Download, Send, CheckCircle2, AlertCircle } from 'lucide-react';
 
 export const FooterSection: React.FC = () => {
   const formRef = useRef<HTMLFormElement>(null);
